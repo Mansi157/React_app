@@ -1,0 +1,9 @@
+.product{
+    border: 2px solid rgb(171, 165, 201);
+    background-color: rgb(220, 218, 235);
+    margin:7px;
+    padding: 7px;
+    border-radius: 10px;
+    height: 270px;
+    width: 300px;
+}
