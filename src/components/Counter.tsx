@@ -9,9 +9,20 @@ type CounterProps ={
 export default function Counter(props: CounterProps){
     const [count, setCount] = useState(props.count);
     const inputRef = useRef<HTMLInputElement>(null);
+    const clickCount=useRef(0);
+
+  //  let clickCount=0
       useEffect(()=>{console.log(count,"count update")},[count])
+     useEffect(()=>{
+        setInterval(()=>{
+            console.log("count",count);
+        },5000);
+        console.log(count,"count update")},[count])
+
     function inc(){
         console.log("increment counter...");
+        clickCount.current++;
+        console.log(clickCount,"Clickcount");
       setCount(count+1);
         console.log("count", count);
     }
@@ -22,6 +33,7 @@ export default function Counter(props: CounterProps){
     // }
     function handleChange(evt: ChangeEvent<HTMLInputElement>){
         setCount(evt.target.valueAsNumber);
+        
     }
     return (
         <div>

@@ -38,6 +38,10 @@ export default function AppBar() {
                             <Link className="navbar-brand" href="/customer">Customer</Link>
                         </li>
                         <li className="nav-item">
+                            <Link className="navbar-brand" href="/suppliers">Supplier</Link>
+                        </li>
+
+                        <li className="nav-item">
                             <button className="btn btn-warning" onClick={handleSwitch}>Switch Theme</button>
                         </li>
 
